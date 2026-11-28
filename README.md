@@ -56,6 +56,34 @@ The final model caught more cigarettes and vapes, with a small drop in precision
 
 [Explore the confusion matrix, confidence threshold analysis, robot startup checks and voice tests](docs/engineering-notes.md).
 
+## Run the portfolio examples
+
+These Python 3 examples were written for this case study. Both run offline with the standard library.
+
+**Compare the team's experiments.** The [validation results CSV](results/training-runs.csv) transcribes all four runs from the final report. From the repository root, compare the 50-epoch baseline with the selected model:
+
+```sh
+python scripts/compare_runs.py --baseline 2 --candidate 4
+```
+
+The final run missed 19 fewer cigarettes and 25 fewer vapes, while precision decreased by 0.2 percentage points. Use run numbers 1 through 4 to inspect the other trade-offs.
+
+**Try the review workflow.** This [standalone example](examples/review_demo.py) starts with a synthetic PC recheck score. The threshold below is illustrative. The example operates on one case per invocation and requires no camera, student records or cloud credentials.
+
+```sh
+python examples/review_demo.py --score 0.80 --threshold 0.70
+python examples/review_demo.py --score 0.80 --threshold 0.70 --decision dismiss
+python examples/review_demo.py --score 0.80 --threshold 0.70 --decision confirm
+```
+
+The first command leaves the case pending. Dismissing it adds zero warnings. Confirming and assigning it adds one. Scores below the threshold are filtered before review.
+
+Run the [automated checks](tests/test_portfolio.py) from the repository root:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
 ## Project materials
 
 This repository documents the team’s graduation project using the final report, *AI-Powered University Assistant Robot for Autonomous Patrol, Smoke Detection, and Voice Interaction*, and the final presentation. The original implementation and model weights are currently unavailable.

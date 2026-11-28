@@ -1,0 +1,5 @@
+run,description,precision,recall,map50,best_f1,missed_cigarettes,missed_vapes,background_false_positives
+1,Corrected dataset (20 epochs),0.893,0.843,0.920,0.87,212,174,628
+2,Corrected dataset (50 epochs),0.923,0.887,0.948,0.90,148,112,458
+3,Robot-style backgrounds,0.927,0.890,0.947,0.91,159,104,462
+4,Phone and pen hard negatives,0.921,0.909,0.955,0.91,129,87,447
