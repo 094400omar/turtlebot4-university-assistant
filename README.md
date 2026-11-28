@@ -50,6 +50,12 @@ Our final report compares four training runs. After correcting the class mapping
 
 The final model caught more cigarettes and vapes, with a small drop in precision. It reached **0.761 mAP@0.50–0.95** and a best **F1 of 0.91** at a confidence threshold of 0.350. These are validation results. On the moving robot, distance, lighting and viewing angle remained practical limits on small-object detection.
 
+## Evaluation figures and integration tests
+
+![Final precision–recall curves for cigarette and vape detection](figures/precision-recall.png)
+
+[Explore the confusion matrix, confidence threshold analysis, robot startup checks and voice tests](docs/engineering-notes.md).
+
 ## Project materials
 
 This repository documents the team’s graduation project using the final report, *AI-Powered University Assistant Robot for Autonomous Patrol, Smoke Detection, and Voice Interaction*, and the final presentation. The original implementation and model weights are currently unavailable.
