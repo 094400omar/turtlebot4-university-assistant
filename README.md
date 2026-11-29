@@ -2,6 +2,13 @@
 
 J.A.R.V.I.S. is an indoor campus robot built by our graduation team at New Giza University. It patrols a mapped building, responds to spoken requests for directions, and uses an onboard camera to flag cigarettes and vapes. A security guard reviews the captured image in a Flutter app before a warning can be assigned.
 
+## Watch the robot in action
+
+| Demonstration | What to look for |
+| --- | --- |
+| [Robot hardware showcase](demos/JARVIS_Robot_Hardware_Showcase.mp4) · 1:03 | A campus walkthrough of the assembled TurtleBot 4, including its mobile base, raised frame and mounted hardware. |
+| [Smoking detection demo](demos/JARVIS_Smoking_Detection_Demo.mp4) · 0:33 | A recording of the live camera display as the detection status changes during a demonstration. |
+
 ## My contribution · Omar Khalifa
 
 I worked across most of the robot system, from configuring the physical TurtleBot 4 to developing its computer vision and contributing to the mobile application. AI/ML was my main focus.
